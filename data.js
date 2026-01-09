@@ -1,0 +1,120 @@
+// File: data.js
+const dictionary = {
+    // CHỦ ĐỀ 1: DU LỊCH (TRAVEL) - 100 TỪ
+    travel: [
+        {h: "护照", v: "Hộ chiếu"}, {h: "签证", v: "Thị thực"}, {h: "机票", v: "Vé máy bay"}, {h: "单程票", v: "Vé một chiều"}, {h: "往返票", v: "Vé khứ hồi"},
+        {h: "机场", v: "Sân bay"}, {h: "登机口", v: "Cửa lên máy bay"}, {h: "航站楼", v: "Nhà ga"}, {h: "行李", v: "Hành lý"}, {h: "超重", v: "Quá cân"},
+        {h: "海关", v: "Hải quan"}, {h: "换钱", v: "Đổi tiền"}, {h: "汇率", v: "Tỷ giá"}, {h: "酒店", v: "Khách sạn"}, {h: "预订", v: "Đặt phòng"},
+        {h: "入住", v: "Nhận phòng"}, {h: "退房", v: "Trả phòng"}, {h: "前台", v: "Lễ tân"}, {h: "房卡", v: "Thẻ phòng"}, {h: "单人房", v: "Phòng đơn"},
+        {h: "双人房", v: "Phòng đôi"}, {h: "大床房", v: "Phòng giường lớn"}, {h: "地图", v: "Bản đồ"}, {h: "导游", v: "Hướng dẫn viên"}, {h: "景点", v: "Điểm tham quan"},
+        {h: "门票", v: "Vé vào cổng"}, {h: "拍照", v: "Chụp ảnh"}, {h: "自拍", v: "Chụp tự sướng"}, {h: "风景", v: "Phong cảnh"}, {h: "故宫", v: "Cố Cung"},
+        {h: "长城", v: "Vạn Lý Trường Thành"}, {h: "广场", v: "Quảng trường"}, {h: "购物", v: "Mua sắm"}, {h: "纪念品", v: "Quà lưu niệm"}, {h: "明信片", v: "Bưu thiếp"},
+        {h: "地铁", v: "Tàu điện ngầm"}, {h: "公交车", v: "Xe buýt"}, {h: "火车站", v: "Ga tàu"}, {h: "高铁", v: "Tàu cao tốc"}, {h: "出租车", v: "Xe taxi"},
+        {h: "打车", v: "Gọi xe"}, {h: "司机", v: "Tài xế"}, {h: "一直走", v: "Đi thẳng"}, {h: "左转", v: "Rẽ trái"}, {h: "右转", v: "Rẽ phải"},
+        {h: "在哪儿", v: "Ở đâu"}, {h: "怎么去", v: "Đi thế nào"}, {h: "远", v: "Xa"}, {h: "近", v: "Gần"}, {h: "迷路", v: "Lạc đường"},
+        {h: "药店", v: "Hiệu thuốc"}, {h: "感冒", v: "Cảm cúm"}, {h: "发烧", v: "Sốt"}, {h: "头疼", v: "Đau đầu"}, {h: "拉肚子", v: "Tiêu chảy"},
+        {h: "过敏", v: "Dị ứng"}, {h: "警察局", v: "Đồn cảnh sát"}, {h: "报警", v: "Báo cảnh sát"}, {h: "丢了", v: "Bị mất"}, {h: "救命", v: "Cứu mạng"},
+        {h: "大使馆", v: "Đại sứ quán"}, {h: "签证申请", v: "Xin visa"}, {h: "免费", v: "Miễn phí"}, {h: "餐厅", v: "Nhà hàng"}, {h: "特色菜", v: "Món đặc sản"},
+        {h: "厕所", v: "Nhà vệ sinh"}, {h: "洗手间", v: "Phòng vệ sinh"}, {h: "毛巾", v: "Khăn tắm"}, {h: "牙刷", v: "Bàn chải"}, {h: "牙膏", v: "Kem đánh răng"},
+        {h: "热水", v: "Nước nóng"}, {h: "空调", v: "Điều hòa"}, {h: "无线网", v: "Wifi"}, {h: "充电器", v: "Sạc pin"}, {h: "变压器", v: "Cục chuyển nguồn"},
+        {h: "出发", v: "Xuất phát"}, {h: "到达", v: "Đến nơi"}, {h: "准时", v: "Đúng giờ"}, {h: "晚点", v: "Chậm trễ"}, {h: "取款机", v: "Máy ATM"},
+        {h: "银行", v: "Ngân hàng"}, {h: "现金", v: "Tiền mặt"}, {h: "刷卡", v: "Quẹt thẻ"}, {h: "微信", v: "Wechat"}, {h: "支付", v: "Thanh toán"},
+        {h: "漂亮", v: "Đẹp"}, {h: "有名", v: "Nổi tiếng"}, {h: "人很多", v: "Rất đông người"}, {h: "排队", v: "Xếp hàng"}, {h: "安全", v: "An toàn"},
+        {h: "危险", v: "Nguy hiểm"}, {h: "好玩", v: "Vui vẻ"}, {h: "累", v: "Mệt"}, {h: "开心", v: "Hạnh phúc"}, {h: "旅行社", v: "Công ty du lịch"},
+        {h: "行李托运", v: "Ký gửi hành lý"}, {h: "安检", v: "Kiểm tra an ninh"}, {h: "转机", v: "Chuyển chuyến bay"}, {h: "直飞", v: "Bay thẳng"}, {h: "保险", v: "Bảo hiểm"}
+    ],
+
+    // CHỦ ĐỀ 2: NẤU ĂN (COOKING) - 100 TỪ
+    cooking: [
+        {h: "做饭", v: "Nấu ăn"}, {h: "厨房", v: "Nhà bếp"}, {h: "食谱", v: "Công thức"}, {h: "厨师", v: "Đầu bếp"}, {h: "切", v: "Thái/Cắt"},
+        {h: "煮", v: "Luộc/Nấu"}, {h: "炒", v: "Xào"}, {h: "炸", v: "Chiên/Rán"}, {h: "蒸", v: "Hấp"}, {h: "烤", v: "Nướng"},
+        {h: "炖", v: "Hầm"}, {h: "烧", v: "Kho"}, {h: "腌", v: "Ướp"}, {h: "凉拌", v: "Trộn gỏi"}, {h: "火候", v: "Độ lửa"},
+        {h: "盐", v: "Muối"}, {h: "糖", v: "Đường"}, {h: "醋", v: "Giấm"}, {h: "酱油", v: "Nước tương"}, {h: "油", v: "Dầu ăn"},
+        {h: "辣椒", v: "Ớt"}, {h: "大蒜", v: "Tỏi"}, {h: "生姜", v: "Gừng"}, {h: "葱", v: "Hành"}, {h: "香料", v: "Gia vị"},
+        {h: "牛肉", v: "Thịt bò"}, {h: "猪肉", v: "Thịt lợn"}, {h: "鸡肉", v: "Thịt gà"}, {h: "鸭肉", v: "Thịt vịt"}, {h: "鸡蛋", v: "Trứng gà"},
+        {h: "海鲜", v: "Hải sản"}, {h: "鱼", v: "Cá"}, {h: "虾", v: "Tôm"}, {h: "螃蟹", v: "Cua"}, {h: "蔬菜", v: "Rau củ"},
+        {h: "青菜", v: "Rau xanh"}, {h: "土豆", v: "Khoai tây"}, {h: "番茄", v: "Cà chua"}, {h: "洋葱", v: "Hành tây"}, {h: "胡萝卜", v: "Cà rốt"},
+        {h: "锅", v: "Nồi"}, {h: "炒锅", v: "Chảo xào"}, {h: "平底锅", v: "Chảo phẳng"}, {h: "蒸锅", v: "Nồi hấp"}, {h: "压力锅", v: "Nồi áp suất"},
+        {h: "电饭煲", v: "Nồi cơm điện"}, {h: "刀", v: "Dao"}, {h: "砧板", v: "Thớt"}, {h: "铲子", v: "Xẻng nấu"}, {h: "勺子", v: "Cái thìa"},
+        {h: "碗", v: "Cái bát"}, {h: "盘子", v: "Cái đĩa"}, {h: "筷子", v: "Đôi đũa"}, {h: "叉子", v: "Cái dĩa"}, {h: "杯子", v: "Cái cốc"},
+        {h: "米饭", v: "Cơm"}, {h: "粥", v: "Cháo"}, {h: "面条", v: "Mì"}, {h: "包子", v: "Bánh bao"}, {h: "饺子", v: "Sủi cảo"},
+        {h: "汤", v: "Canh/Súp"}, {h: "火锅", v: "Lẩu"}, {h: "点心", v: "Điểm tâm"}, {h: "面包", v: "Bánh mì"}, {h: "牛奶", v: "Sữa"},
+        {h: "开水", v: "Nước sôi"}, {h: "洗菜", v: "Rửa rau"}, {h: "剥皮", v: "Gọt vỏ"}, {h: "搅拌", v: "Khuấy/Trộn"}, {h: "准备", v: "Chuẩn bị"},
+        {h: "新鲜", v: "Tươi"}, {h: "坏了", v: "Hỏng/Thiu"}, {h: "味道", v: "Hương vị"}, {h: "酸", v: "Chua"}, {h: "甜", v: "Ngọt"},
+        {h: "苦", v: "Đắng"}, {h: "辣", v: "Cay"}, {h: "咸", v: "Mặn"}, {h: "香", v: "Thơm"}, {h: "油腻", v: "Dầu mỡ"},
+        {h: "清淡", v: "Thanh đạm"}, {h: "好喝", v: "Ngon (nước)"}, {h: "好吃", v: "Ngon (đồ ăn)"}, {h: "午饭", v: "Bữa trưa"}, {h: "晚饭", v: "Bữa tối"},
+        {h: "早饭", v: "Bữa sáng"}, {h: "宵夜", v: "Ăn đêm"}, {h: "洗碗", v: "Rửa bát"}, {h: "垃圾桶", v: "Thùng rác"}, {h: "冰箱", v: "Tủ lạnh"},
+        {h: "微波炉", v: "Lò vi sóng"}, {h: "烤箱", v: "Lò nướng"}, {h: "油烟机", v: "Máy hút mùi"}, {h: "开瓶器", v: "Mở nút chai"}, {h: "烧烤", v: "Tiệc nướng"}
+    ],
+
+    // CHỦ ĐỀ 3: ĐỜI SỐNG (LIFE) - 100 TỪ
+    life: [
+        {h: "早上", v: "Buổi sáng"}, {h: "中午", v: "Buổi trưa"}, {h: "晚上", v: "Buổi tối"}, {h: "起床", v: "Thức dậy"}, {h: "刷牙", v: "Đánh răng"},
+        {h: "洗脸", v: "Rửa mặt"}, {h: "梳头", v: "Chải đầu"}, {h: "洗澡", v: "Tắm"}, {h: "穿衣服", v: "Mặc quần áo"}, {h: "照镜子", v: "Soi gương"},
+        {h: "出门", v: "Ra ngoài"}, {h: "去上班", v: "Đi làm"}, {h: "去上学", v: "Đi học"}, {h: "写作业", v: "Viết bài tập"}, {h: "听课", v: "Nghe giảng"},
+        {h: "开会", v: "Họp"}, {h: "下班", v: "Tan sở"}, {h: "回家", v: "Về nhà"}, {h: "买菜", v: "Mua rau"}, {h: "散步", v: "Đi dạo"},
+        {h: "看电视", v: "Xem Tivi"}, {h: "玩电脑", v: "Chơi máy tính"}, {h: "手机", v: "Điện thoại"}, {h: "充电", v: "Sạc pin"}, {h: "发微信", v: "Gửi Wechat"},
+        {h: "打电话", v: "Gọi điện"}, {h: "听音乐", v: "Nghe nhạc"}, {h: "看书", v: "Đọc sách"}, {h: "睡觉", v: "Đi ngủ"}, {h: "做梦", v: "Nằm mơ"},
+        {h: "休息", v: "Nghỉ ngơi"}, {h: "锻炼", v: "Tập thể dục"}, {h: "跑步", v: "Chạy bộ"}, {h: "游泳", v: "Bơi"}, {h: "打球", v: "Đánh bóng"},
+        {h: "周末", v: "Cuối tuần"}, {h: "放假", v: "Nghỉ lễ"}, {h: "过年", v: "Ăn Tết"}, {h: "生日", v: "Sinh nhật"}, {h: "礼物", v: "Quà tặng"},
+        {h: "整理", v: "Sắp xếp"}, {h: "打扫", v: "Dọn dẹp"}, {h: "洗衣服", v: "Giặt đồ"}, {h: "晒衣服", v: "Phơi đồ"}, {h: "扫地", v: "Quét nhà"},
+        {h: "搬家", v: "Chuyển nhà"}, {h: "邻居", v: "Hàng xóm"}, {h: "家人", v: "Người thân"}, {h: "孩子", v: "Trẻ con"}, {h: "老师", v: "Giáo viên"},
+        {h: "心情", v: "Tâm trạng"}, {h: "开心", v: "Vui vẻ"}, {h: "伤心", v: "Đau lòng"}, {h: "生气", v: "Tức giận"}, {h: "害怕", v: "Sợ hãi"},
+        {h: "担心", v: "Lo lắng"}, {h: "累", v: "Mệt"}, {h: "舒服", v: "Thoải mái"}, {h: "难受", v: "Khó chịu"}, {h: "寂寞", v: "Cô đơn"},
+        {h: "天气", v: "Thời tiết"}, {h: "晴天", v: "Trời nắng"}, {h: "下雨", v: "Trời mưa"}, {h: "刮风", v: "Gió thổi"}, {h: "下雪", v: "Tuyết rơi"},
+        {h: "冷", v: "Lạnh"}, {h: "热", v: "Nóng"}, {h: "暖和", v: "Ấm áp"}, {h: "春天", v: "Mùa xuân"}, {h: "夏天", v: "Mùa hè"},
+        {h: "秋天", v: "Mùa thu"}, {h: "冬天", v: "Mùa đông"}, {h: "时间", v: "Thời gian"}, {h: "点", v: "Giờ"}, {h: "分", v: "Phút"},
+        {h: "秒", v: "Giây"}, {h: "今天", v: "Hôm nay"}, {h: "明天", v: "Ngày mai"}, {h: "昨天", v: "Hôm qua"}, {h: "现在", v: "Bây giờ"},
+        {h: "银行", v: "Ngân hàng"}, {h: "取钱", v: "Rút tiền"}, {h: "理发", v: "Cắt tóc"}, {h: "换衣服", v: "Thay đồ"}, {h: "找钥匙", v: "Tìm chìa khóa"},
+        {h: "干净", v: "Sạch sẽ"}, {h: "脏", v: "Bẩn"}, {h: "等一下", v: "Chờ một chút"}, {h: "帮忙", v: "Giúp đỡ"}, {h: "照顾", v: "Chăm sóc"},
+        {h: "上网", v: "Lên mạng"}, {h: "垃圾", v: "Rác"}, {h: "扔垃圾", v: "Vứt rác"}, {h: "修理", v: "Sửa chữa"}, {h: "健康", v: "Sức khỏe"}
+    ],
+
+    // CHỦ ĐỀ 4: MUA SẮM (SHOPPING) - 100 TỪ
+    shopping: [
+        {h: "购物", v: "Mua sắm"}, {h: "买东西", v: "Mua đồ"}, {h: "商场", v: "TT thương mại"}, {h: "超市", v: "Siêu thị"}, {h: "商店", v: "Cửa hàng"},
+        {h: "便利店", v: "Cửa hàng tiện lợi"}, {h: "市场", v: "Chợ"}, {h: "网上购物", v: "Mua hàng online"}, {h: "淘宝", v: "Taobao"}, {h: "快递", v: "Chuyển phát nhanh"},
+        {h: "价格", v: "Giá cả"}, {h: "多少钱", v: "Bao nhiêu tiền"}, {h: "贵", v: "Đắt"}, {h: "便宜", v: "Rẻ"}, {h: "打折", v: "Giảm giá"},
+        {h: "买一送一", v: "Mua một tặng một"}, {h: "优惠券", v: "Phiếu giảm giá"}, {h: "会员卡", v: "Thẻ thành viên"}, {h: "钱包", v: "Ví tiền"}, {h: "付钱", v: "Trả tiền"},
+        {h: "现金", v: "Tiền mặt"}, {h: "刷卡", v: "Quẹt thẻ"}, {h: "微信支付", v: "Thanh toán WeChat"}, {h: "支付宝", v: "Alipay"}, {h: "找钱", v: "Trả lại tiền thừa"},
+        {h: "衣服", v: "Quần áo"}, {h: "裤子", v: "Quần"}, {h: "裙子", v: "Váy"}, {h: "衬衫", v: "Áo sơ mi"}, {h: "外套", v: "Áo khoác"},
+        {h: "袜子", v: "Vớ/Tất"}, {h: "内衣", v: "Đồ lót"}, {h: "鞋子", v: "Giày"}, {h: "运动鞋", v: "Giày thể thao"}, {h: "拖鞋", v: "Dép"},
+        {h: "帽子", v: "Mũ"}, {h: "围巾", v: "Khăn choàng"}, {h: "皮带", v: "Thắt lưng"}, {h: "包包", v: "Túi xách"}, {h: "手表", v: "Đồng hồ"},
+        {h: "眼镜", v: "Mắt kính"}, {h: "首饰", v: "Trang sức"}, {h: "戒指", v: "Nhẫn"}, {h: "项链", v: "Dây chuyền"}, {h: "试衣间", v: "Phòng thay đồ"},
+        {h: "试一下", v: "Thử một chút"}, {h: "大号", v: "Size L"}, {h: "中号", v: "Size M"}, {h: "小号", v: "Size S"}, {h: "合适", v: "Vừa vặn"},
+        {h: "质量", v: "Chất lượng"}, {h: "品牌", v: "Thương hiệu"}, {h: "正品", v: "Hàng thật"}, {h: "假货", v: "Hàng giả"}, {h: "新款", v: "Mẫu mới"},
+        {h: "旧款", v: "Mẫu cũ"}, {h: "化妆品", v: "Mỹ phẩm"}, {h: "口红", v: "Son môi"}, {h: "香水", v: "Nước hoa"}, {h: "洗面奶", v: "Sữa rửa mặt"},
+        {h: "洗发水", v: "Dầu gội"}, {h: "沐浴露", v: "Sữa tắm"}, {h: "纸巾", v: "Khăn giấy"}, {h: "毛巾", v: "Khăn lau"}, {h: "洗衣粉", v: "Bột giặt"},
+        {h: "零食", v: "Đồ ăn vặt"}, {h: "饮料", v: "Đồ uống"}, {h: "水果", v: "Trái cây"}, {h: "蔬菜", v: "Rau"}, {h: "面包", v: "Bánh mì"},
+        {h: "牛奶", v: "Sữa"}, {h: "矿泉水", v: "Nước khoáng"}, {h: "啤酒", v: "Bia"}, {h: "红酒", v: "Rượu vang"}, {h: "巧克力", v: "Socola"},
+        {h: "袋子", v: "Cái túi"}, {h: "推车", v: "Xe đẩy"}, {h: "服务员", v: "Nhân viên"}, {h: "排队", v: "Xếp hàng"}, {h: "收银台", v: "Quầy thu ngân"},
+        {h: "发票", v: "Hóa đơn"}, {h: "退货", v: "Trả hàng"}, {h: "换货", v: "Đổi hàng"}, {h: "售后服务", v: "Dịch vụ sau bán"}, {h: "满意", v: "Hài lòng"},
+        {h: "不满意", v: "Không hài lòng"}, {h: "逛街", v: "Dạo phố"}, {h: "挑选", v: "Lựa chọn"}, {h: "包装", v: "Đóng gói"}, {h: "重量", v: "Trọng lượng"},
+        {h: "斤", v: "Cân (500g)"}, {h: "公斤", v: "Kilogram"}, {h: "全部", v: "Tất cả"}, {h: "一共", v: "Tổng cộng"}, {h: "礼物", v: "Quà"},
+        {h: "奢侈品", v: "Hàng xa xỉ"}, {h: "家电", v: "Đồ gia dụng"}, {h: "二手", v: "Hàng cũ"}, {h: "定金", v: "Tiền đặt cọc"}, {h: "余额", v: "Số dư"}
+    ],
+
+    // CHỦ ĐỀ 5: CÔNG SỞ (OFFICE) - 100 TỪ
+    office: [
+        {h: "公司", v: "Công ty"}, {h: "办公室", v: "Văn phòng"}, {h: "部门", v: "Phòng ban"}, {h: "经理", v: "Giám đốc"}, {h: "老板", v: "Ông chủ"},
+        {h: "同事", v: "Đồng nghiệp"}, {h: "员工", v: "Nhân viên"}, {h: "秘书", v: "Thư ký"}, {h: "上班", v: "Đi làm"}, {h: "下班", v: "Tan làm"},
+        {h: "加班", v: "Làm thêm giờ"}, {h: "打卡", v: "Chấm công"}, {h: "迟到", v: "Đi trễ"}, {h: "早退", v: "Về sớm"}, {h: "请假", v: "Xin nghỉ"},
+        {h: "会议", v: "Cuộc họp"}, {h: "开会", v: "Họp"}, {h: "议程", v: "Chương trình họp"}, {h: "文件", v: "Tài liệu"}, {h: "报告", v: "Báo cáo"},
+        {h: "资料", v: "Tư liệu"}, {h: "名片", v: "Danh thiếp"}, {h: "文件夹", v: "Bìa hồ sơ"}, {h: "打印机", v: "Máy in"}, {h: "复印机", v: "Máy photo"},
+        {h: "扫描", v: "Scan"}, {h: "传真", v: "Fax"}, {h: "电脑", v: "Máy tính"}, {h: "笔记本", v: "Sổ tay/Laptop"}, {h: "键盘", v: "Bàn phím"},
+        {h: "鼠标", v: "Con chuột"}, {h: "屏幕", v: "Màn hình"}, {h: "网络", v: "Mạng"}, {h: "电邮", v: "Email"}, {h: "回复", v: "Trả lời"},
+        {h: "签字", v: "Ký tên"}, {h: "盖章", v: "Đóng dấu"}, {h: "合同", v: "Hợp đồng"}, {h: "合作", v: "Hợp tác"}, {h: "客户", v: "Khách hàng"},
+        {h: "面试", v: "Phỏng vấn"}, {h: "招聘", v: "Tuyển dụng"}, {h: "录用", v: "Nhận việc"}, {h: "试用期", v: "Thời gian thử việc"}, {h: "转正", v: "Chính thức"},
+        {h: "简历", v: "Sơ yếu lý lịch"}, {h: "升职", v: "Thăng chức"}, {h: "辞职", v: "Từ chức"}, {h: "退休", v: "Nghỉ hưu"}, {h: "工资", v: "Lương"},
+        {h: "奖金", v: "Thưởng"}, {h: "福利", v: "Phúc lợi"}, {h: "五险一金", v: "BH và quỹ nhà ở"}, {h: "休假", v: "Nghỉ phép"}, {h: "出差", v: "Đi công tác"},
+        {h: "计划", v: "Kế hoạch"}, {h: "目标", v: "Mục tiêu"}, {h: "任务", v: "Nhiệm vụ"}, {h: "压力", v: "Áp lực"}, {h: "效率", v: "Hiệu suất"},
+        {h: "专业", v: "Chuyên nghiệp"}, {h: "能力", v: "Năng lực"}, {h: "经验", v: "Kinh nghiệm"}, {h: "简历", v: "CV"}, {h: "职位", v: "Vị trí"},
+        {h: "负责", v: "Chịu trách nhiệm"}, {h: "沟通", v: "Giao tiếp"}, {h: "团结", v: "Đoàn kết"}, {h: "竞争", v: "Cạnh tranh"}, {h: "加班费", v: "Lương tăng ca"},
+        {h: "办公桌", v: "Bàn làm việc"}, {h: "椅子", v: "Ghế"}, {h: "笔", v: "Bút"}, {h: "纸", v: "Giấy"}, {h: "笔记本", v: "Vở"},
+        {h: "饮水机", v: "Máy nước uống"}, {h: "茶水间", v: "Phòng nghỉ/Trà"}, {h: "食堂", v: "Căng tin"}, {h: "午休", v: "Nghỉ trưa"}, {h: "项目", v: "Dự án"},
+        {h: "进度", v: "Tiến độ"}, {h: "延期", v: "Trì hoãn"}, {h: "完成", v: "Hoàn thành"}, {h: "修改", v: "Chỉnh sửa"}, {h: "删除", v: "Xóa"},
+        {h: "保存", v: "Lưu"}, {h: "下载", v: "Tải về"}, {h: "上传", v: "Tải lên"}, {h: "密码", v: "Mật mã"}, {h: "系统", v: "Hệ thống"},
+        {h: "软件", v: "Phần mềm"}, {h: "硬件", v: "Phần cứng"}, {h: "升级", v: "Nâng cấp"}, {h: "解决", v: "Giải quyết"}, {h: "问题", v: "Vấn đề"},
+        {h: "建议", v: "Góp ý"}, {h: "意见", v: "Ý kiến"}, {h: "决定", v: "Quyết định"}, {h: "同意", v: "Đồng ý"}, {h: "反对", v: "Phản đối"}
+    ]
+};
